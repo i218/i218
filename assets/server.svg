@@ -1,4 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 25" fill="none" stroke="#afc39c" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="5" y="3" width="30" height="19" rx="1.5"/>
-  <path d="M5 12.5h30M10 8h8m-8 9h8m9-9h2m-2 9h2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="92" viewBox="0 0 256 92" fill="none" stroke="#344b5c" stroke-linecap="round" stroke-linejoin="round">
+  <rect x=".6" y=".6" width="254.8" height="90.8" rx="7" stroke="#d1d9e0" stroke-width="1.2"/>
+  <circle cx="128" cy="46" r="39" fill="#f6f8fa" stroke="#e2e9ee"/>
+  <!-- Update queue and server pair -->
+  <path d="M61 45H82V29H98M82 45V63H98M159 29H174V63H159" stroke-width="1.8"/>
+  <path d="M174 46H192" stroke="#22965c" stroke-dasharray="3 4" stroke-width="2"/>
+  <path d="M82 45h.1M174 46h.1" stroke="#22965c" stroke-width="6"/>
+  <path d="M21 36L40 27L60 36V56L40 66L21 56Z" fill="#e3eaef" stroke-width="1.8"/>
+  <path d="M40 45L60 36V56L40 66Z" fill="#91a7b2"/>
+  <path d="M21 36L40 45V66M31 32L50 41V49" stroke-width="1.5"/>
+  <path d="M17 35Q29 11 55 22L60 25M59 18L60 25L52 26M64 57Q50 81 24 70L19 67M20 74L19 67L27 66" stroke="#22965c" stroke-width="2"/>
+  <rect x="98" y="16" width="61" height="60" rx="5" fill="#b9cbd5" stroke-width="2"/>
+  <g fill="#316d74" stroke-width="1.6">
+    <rect x="103" y="22" width="51" height="20" rx="3"/>
+    <rect x="103" y="50" width="51" height="20" rx="3"/>
+  </g>
+  <path d="M110 28V36M115 28V36M120 28V36M110 56V64M115 56V64M120 56V64" stroke="#e3eaef" stroke-width="1.8"/>
+  <path d="M139 32h.1M147 32h.1M139 60h.1M147 60h.1" stroke="#77c9b1" stroke-width="4"/>
+  <!-- Separate client settings branch -->
+  <rect x="192" y="26" width="46" height="34" rx="4" fill="#e3eaef" stroke-width="1.8"/>
+  <path d="M208 67H222M215 60V67M199 37H231M199 48H231" stroke-width="1.8"/>
+  <g fill="#77c9b1" stroke-width="1.6">
+    <circle cx="208" cy="37" r="4"/><circle cx="222" cy="48" r="4"/>
+  </g>
 </svg>

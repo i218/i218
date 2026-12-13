@@ -1,4 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 25" fill="none" stroke="#afc39c" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="5" y="3" width="30" height="19" rx="1.5"/>
-  <path d="M5 9h30M9 6h1m3 0h1m-4 7 3 2-3 2m6 0h6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="92" viewBox="0 0 256 92" fill="none" stroke="#344b5c" stroke-linecap="round" stroke-linejoin="round">
+  <rect x=".6" y=".6" width="254.8" height="90.8" rx="7" stroke="#d1d9e0" stroke-width="1.2"/>
+  <circle cx="128" cy="46" r="39" fill="#f6f8fa" stroke="#e2e9ee"/>
+  <!-- Process records, classifier and two output classes -->
+  <path d="M14 46H22M74 23H81Q87 23 87 29V63Q87 69 81 69H74M74 46H106M150 46H169V27H189M169 46V65H189" stroke-width="1.7"/>
+  <path d="M151 46H169V27H189" stroke="#22965c" stroke-width="2"/>
+  <g fill="#e3eaef" stroke-width="1.6">
+    <rect x="22" y="15" width="52" height="16" rx="4"/>
+    <rect x="22" y="38" width="52" height="16" rx="4"/>
+    <rect x="22" y="61" width="52" height="16" rx="4"/>
+  </g>
+  <path stroke="#316d74" stroke-width="6" d="M31 23h1M31 46h1M31 69h1"/>
+  <path stroke-width="1.5" d="M41 21H64M41 25H54M41 44H58M41 48H65M41 67H63M41 71H59"/>
+  <path d="M87 46h.1M169 46h.1" stroke="#22965c" stroke-width="6"/>
+  <path d="M113 19V26M123 19V26M133 19V26M143 19V26M113 66V73M123 66V73M133 66V73M143 66V73" stroke-width="2"/>
+  <rect x="105" y="25" width="46" height="42" rx="7" fill="#b9cbd5" stroke-width="2"/>
+  <rect x="111" y="31" width="34" height="30" rx="4" fill="#316d74"/>
+  <path d="M118 39L128 46L118 53M128 46H138" stroke="#77c9b1" stroke-width="2"/>
+  <path d="M118 39h.1M118 53h.1M138 46h.1" stroke="white" stroke-width="5"/>
+  <rect x="189" y="14" width="43" height="26" rx="4" fill="#e3eaef" stroke-width="1.8"/>
+  <path d="M190 22H231M195 18H198M202 18H204M195 27H207V35H195Z" fill="#77c9b1" stroke-width="1.4"/>
+  <path d="M212 28H225M212 33H220"/>
+  <path d="M198 54Q189 54 188 71Q188 81 198 74L203 69H218L223 74Q233 81 233 71Q232 54 223 54Z" fill="#77c9b1" stroke-width="1.8"/>
+  <path d="M195 62H203M199 58V66M221 63h.1M226 60h.1" stroke="#183745" stroke-width="2.5"/>
 </svg>

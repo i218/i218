@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="92" viewBox="0 0 256 92" fill="none" stroke="#91acbc" stroke-linecap="round" stroke-linejoin="round">
+  <rect x=".6" y=".6" width="254.8" height="90.8" rx="7" stroke="#30363d" stroke-width="1.2"/>
+  <circle cx="128" cy="46" r="39" fill="#161f29" stroke="#30404b"/>
+  <!-- Apron and parked aircraft -->
+  <path stroke="#30363d" d="M14 62V45L39 33L64 45V61M20 62V47H57V62M24 51H53M24 55H53M188 62V49H218V57H239V62"/>
+  <path d="M13 72H243M33 79H64M178 79H222" stroke="#91a7b2"/>
+  <path d="M81 54L83 66M173 52V66M169 61L173 65" stroke-width="2"/>
+  <g fill="#344b5c">
+    <circle cx="83" cy="67" r="4.6"/><circle cx="173" cy="68" r="3.5"/>
+  </g>
+  <path d="M83 67h.1m89.9 1h.1" stroke="white" stroke-width="2.5"/>
+  <path d="M60 47L47 16H61L90 43M66 49H39L31 43H67" fill="#b9cbd5" stroke-width="1.8"/>
+  <path d="M50 21H65L72 28H53Z" fill="#316d74" stroke="none"/>
+  <path d="M45 48H58V56H45Z" fill="#91a7b2"/>
+  <path d="M59 45L126 40L154 38L189 41Q205 42 222 50Q211 53 188 53L161 54L150 61H124L116 56H59Z" fill="#e3eaef" stroke-width="2"/>
+  <path d="M125 41Q151 18 171 35L177 41Z" fill="#316d74" stroke-width="1.8"/>
+  <path d="M138 37Q151 28 160 33L157 38Z" fill="#77c9b1" stroke="none"/>
+  <path d="M162 32L158 40M191 42L187 52M116 56L155 53"/>
+  <path d="M68 50H137L100 60H62Z" fill="#b9cbd5" stroke-width="1.5"/>
+  <path d="M68 54H105" stroke="#ffffff" stroke-width="2"/>
+  <!-- Ground cart, cable and safety cone -->
+  <path d="M142 59Q160 78 202 65" stroke="#316d74" stroke-width="1.5"/>
+  <rect x="201" y="59" width="23" height="9" rx="2" fill="#77c9b1" stroke-width="1.5"/>
+  <path d="M205 62V65M209 62V65M213 62V65M224 64H230L234 60"/>
+  <circle cx="206" cy="70" r="2" fill="#344b5c"/><circle cx="219" cy="70" r="2" fill="#344b5c"/>
+  <path d="M27 71L31 60L35 71Z" fill="#e5533d" stroke="#ad3829"/>
+  <path d="M29.5 66H32.5" stroke="white" stroke-width="2"/>
+</svg>
