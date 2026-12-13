@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<svg xmlns="http://www.w3.org/2000/svg" width="925" height="525" viewBox="17.5 17.5 925 525">
 <title>i218 · GitHub contributions · {{range}}</title>
 <rect width="960" height="560" fill="white"/>
 <rect x="18" y="18" width="924" height="229" rx="7" fill="white" stroke="#d1d9e0"/>
