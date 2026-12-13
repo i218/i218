@@ -1,3 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 86" width="780" height="86" fill="none">
-  <path d="M3 72 C140 72 153 64 202 43 S284 8 306 29 C330 55 307 78 282 65 C260 54 270 25 294 21 C324 15 352 47 379 54 C423 69 465 59 522 46 S660 20 751 20" stroke="#a8c984" stroke-width="1.25" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 86" width="780" height="86">
+  <style>
+    svg { color: #497a66 }
+    @media (prefers-color-scheme: dark) { svg { color: #a4cfac } }
+  </style>
+  <path d="M15 75 H205
+           C272 75 340 62 340 33
+           C340 17 327 7 311 7
+           C293 7 279 20 279 37
+           C279 62 315 75 385 75
+           C493 75 557 32 677 32 H715"
+        fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+  <path fill="currentColor" transform="translate(715 32)"
+        d="M0 -1 L-2 -11 H2 L9 -3.5 L23 -4 L14 -22 Q13 -24 16 -24 H19
+           L34 -4 H41 C46 -4 51 -1.5 51 0 C51 1.5 46 4 41 4 H34
+           L19 24 H16 Q13 24 14 22 L23 4 L9 3.5 L2 11 H-2 L0 1 Z"/>
 </svg>

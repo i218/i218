@@ -1,6 +1,6 @@
 # 218's flight program
 
-![Пилотажная траектория с петлёй](assets/flight-path.svg)
+![An aircraft flying right after a vertical loop](assets/flight-path.svg?v=2)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
