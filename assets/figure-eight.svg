@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 48" width="780" height="48">
+  <style>
+    svg { color: #a8c984 }
+  </style>
+  <path d="M16 42 H311 C354 42 389 6 432 6 C473 6 473 42 432 42 C389 42 354 6 311 6 C270 6 270 42 311 42 C354 42 389 6 432 6 C529 6 557 20 655 20 H730.69"
+        fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+  <path fill="currentColor" transform="translate(730.69 20) scale(.68)"
+        d="M0 -1 L-2 -11 H2 L9 -3.5 L23 -4 L14 -22 Q13 -24 16 -24 H19
+           L34 -4 H41 C46 -4 51 -1.5 51 0 C51 1.5 46 4 41 4 H34
+           L19 24 H16 Q13 24 14 22 L23 4 L9 3.5 L2 11 H-2 L0 1 Z"/>
+</svg>
