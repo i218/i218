@@ -2,6 +2,7 @@
 
 ![Пилотажная траектория с петлёй](assets/flight-path.svg)
 
+<dl><dd>
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
@@ -26,6 +27,7 @@
     </td>
   </tr>
 </table>
+</dd></dl>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/flight-dark.svg">
