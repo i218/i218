@@ -97,7 +97,12 @@ if (points.length < 2) {
   // Keep the calendar fade. Its transform maps (497, 418) to the radar centre.
   template = template.replace(/<g id="aircraft">[\s\S]*?<path d="M89 509/, '<path d="M89 509');
   const fade = animate('opacity','0;0;1;1;0;0',[0,4.5,5.2,20.3,21,22]);
-  data.route = `<text id="no-signal" x="497" y="418" dy=".35em" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="2" fill="#b4232d" opacity="0">NO SIGNAL${fade}</text>`;
+  data.route = `<g opacity="0">
+    ${fade}
+    <text id="no-signal" x="497" y="418" dy=".35em" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="2" fill="#b4232d">NO SIGNAL<animate
+      attributeName="opacity" dur="2.2s" repeatCount="indefinite" values="1;.38;1"
+      keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/></text>
+  </g>`;
 }
 const light = template.replace(/{{(\w+)}}/g, (_,key) => {
   assert(Object.hasOwn(data,key));
