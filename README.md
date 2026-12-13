@@ -26,3 +26,8 @@
     </td>
   </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flight-dark.svg">
+  <img src="assets/flight-light.svg" width="100%" alt="Tower log and flight radar showing i218’s GitHub contributions and streaks over the past year">
+</picture>
