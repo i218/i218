@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 86" width="780" height="86">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 64" width="780" height="64">
   <style>
     svg { color: #a8c984 }
   </style>
-  <path d="M15 75 H205
-           C272 75 340 62 340 33
-           C340 17 327 7 311 7
-           C293 7 279 20 279 37
-           C279 62 315 75 385 75
-           C493 75 557 32 677 32 H715"
+  <path d="M16 58 H231.5
+           C281.75 58 332.75 48.25 332.75 26.5
+           C332.75 14.5 323 7 311 7
+           C297.5 7 287 16.75 287 29.5
+           C287 48.25 314 58 366.5 58
+           C474 58 559 25 664 25 H723.55"
         fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
-  <path fill="currentColor" transform="translate(715 32)"
+  <path fill="currentColor" transform="translate(723.55 25) scale(.82)"
         d="M0 -1 L-2 -11 H2 L9 -3.5 L23 -4 L14 -22 Q13 -24 16 -24 H19
            L34 -4 H41 C46 -4 51 -1.5 51 0 C51 1.5 46 4 41 4 H34
            L19 24 H16 Q13 24 14 22 L23 4 L9 3.5 L2 11 H-2 L0 1 Z"/>
