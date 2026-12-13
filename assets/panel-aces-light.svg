@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="600" text-anchor="middle" fill="#1f2328" width="326.4" height="236" viewBox="0 0 326.4 236">
+<title>Project Aces Core</title>
+<style>@media (max-width: 119px) { text { font-size: 13.5px } }</style>
+<g transform="translate(16.64 0) scale(2.7176 2.7126)">
+<defs>
+<clipPath id="frame">
+<rect x=".5" y=".5" width="340" height="86" rx="7"/>
+</clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="341" height="87" fill="#f6f8fa"/>
+<g fill="none" stroke="#d6e7e1">
+<circle cx="170.5" cy="33" r="42"/>
+<circle cx="170.5" cy="33" r="87"/>
+<circle cx="170.5" cy="33" r="132"/>
+</g>
+<path d="M0 33H341" stroke="#9dbdb5" stroke-dasharray="2 4"/>
+<path d="M114 10V77M227 10V77" stroke="#d1d9e0"/>
+<g transform="translate(57 33)">
+<svg xmlns="http://www.w3.org/2000/svg" x="-52" y="-19" width="104" height="38" viewBox="0 0 256 92" fill="none" stroke="#344b5c" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Apron markings -->
+  <path d="M25 17H54V28M54 64V75H25M206 28V17H231M206 64V75H231" stroke="#b9cbd5" stroke-width="1.5"/>
+  <path d="M15 46H66M191 46H241" stroke="#91a7b2" stroke-dasharray="7 5"/>
+  <path d="M197 37V55M203 40V52" stroke="#22965c" stroke-width="2"/>
+  <g fill="#e5533d" stroke="#ad3829">
+    <circle cx="52" cy="35" r="2.4"/>
+<circle cx="52" cy="57" r="2.4"/>
+  </g>
+  <!-- F-16 seen from above -->
+  <g stroke-width="1.6">
+    <path fill="#91a7b2" d="M68 41H84V51H68Z"/>
+    <path fill="#b9cbd5" d="M101 39L78 25H68L74 40L88 44H101ZM101 53L78 67H68L74 52L88 48H101Z"/>
+    <path fill="#e3eaef" d="M190 46Q181 41 167 40L149 39Q140 38 130 29L108 9H96L99 34L84 37L76 39V53L84 55L99 58L96 83H108L130 63Q140 54 149 53L167 52Q181 51 190 46Z"/>
+    <path fill="#b9cbd5" stroke-width=".9" d="M96 9H108L114 14H97ZM96 83H108L114 78H97ZM99 34L97 15H102L106 33ZM99 58L97 77H102L106 59Z"/>
+    <path d="M85 37L119 39L141 42M85 55L119 53L141 50M168 40Q165 46 168 52" stroke-width="1"/>
+    <path fill="#316d74" d="M132 46Q140 41 153 41.5Q162 42 164 46Q162 50 153 50.5Q140 51 132 46Z"/>
+    <path d="M141 45Q147 43 154 44" stroke="#77c9b1" stroke-width="2"/>
+    <path d="M157 42Q155 46 157 50" stroke-width="1"/>
+    <path d="M79 46L94 43L126 46L94 49Z" fill="#77c9b1" stroke-width="1.2"/>
+    <path d="M72 43V49M80 41V51" stroke-width="1"/>
+  </g>
+</svg>
+<text y="40">Project Aces</text>
+</g>
+</g>
+<rect x=".5" y=".5" width="340" height="86" rx="7" stroke="#c7d1da" fill="none"/>
+</g>
+</svg>

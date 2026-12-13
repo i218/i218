@@ -2,10 +2,7 @@
 
 <picture><img src="assets/flight-path.svg?v=3" width="100%" alt="An aircraft flying right after a vertical loop"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img src="assets/projects-light.svg" width="100%" alt="Project Aces, App Classifier and Zomboid Tools">
-</picture>
+<a href="https://github.com/i218/project-aces-core"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-aces-dark.svg"><img src="assets/panel-aces-light.svg" width="34%" alt="Project Aces Core repository"></picture></a><a href="https://github.com/i218/WindowsAppClassifier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-classifier-dark.svg"><img src="assets/panel-classifier-light.svg" width="32%" alt="WindowsAppClassifier repository"></picture></a><a href="https://github.com/i218/zomboid-workshop-sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/panel-tools-dark.svg"><img src="assets/panel-tools-light.svg" width="34%" alt="Zomboid Tools — WorkshopSentinel repository"></picture></a>
 
 <dl>
 <dd>
