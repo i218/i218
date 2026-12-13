@@ -94,9 +94,10 @@ const data = {range, total:total.toLocaleString('en-US'), current:label(current)
   active:label(points.length).replace(' ', ' active '), months, bars, cells, route, path};
 let template = readFileSync('scripts/flight.svg.tpl','utf8').replaceAll('\r\n','\n');
 if (points.length < 2) {
-  template = template.replace(/<g id="aircraft">[\s\S]*?<path d="M89 509/, '<path d="M89 509')
-    .replace(/<animate attributeName="opacity"[^>]+\/>/g, '');
-  data.route = [];
+  // Keep the calendar fade. Its transform maps (497, 418) to the radar centre.
+  template = template.replace(/<g id="aircraft">[\s\S]*?<path d="M89 509/, '<path d="M89 509');
+  const fade = animate('opacity','0;0;1;1;0;0',[0,4.5,5.2,20.3,21,22]);
+  data.route = `<text id="no-signal" x="497" y="418" dy=".35em" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="2" fill="#b4232d" opacity="0">NO SIGNAL${fade}</text>`;
 }
 const light = template.replace(/{{(\w+)}}/g, (_,key) => {
   assert(Object.hasOwn(data,key));
@@ -104,6 +105,7 @@ const light = template.replace(/{{(\w+)}}/g, (_,key) => {
 });
 assert(!/NaN|undefined|{{/.test(light));
 const palette = {
+  '#b4232d':'#ff8088',
   '#1f2328':'#f0f6fc', '#59636e':'#b1bac4', '#d1d9e0':'#30363d', '#203f53':'#c5e8ff',
   '#eff2f5':'#161b22', '#aceebb':'#0e4429', '#4ac26b':'#006d32', '#2da44e':'#26a641', '#116329':'#39d353',
   '#f6f8fa':'#161f29', '#e2e9ee':'#30404b', '#344b5c':'#91acbc',
