@@ -1,6 +1,6 @@
 # 218's flight program
 
-![An aircraft flying right after a vertical loop](assets/flight-path.svg?v=2)
+![An aircraft flying right after a vertical loop](assets/flight-path.svg?v=3)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">

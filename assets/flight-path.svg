@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 86" width="780" height="86">
   <style>
-    svg { color: #497a66 }
-    @media (prefers-color-scheme: dark) { svg { color: #a4cfac } }
+    svg { color: #a8c984 }
   </style>
   <path d="M15 75 H205
            C272 75 340 62 340 33
